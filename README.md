@@ -100,7 +100,7 @@ TensorFlow · PyTorch · Git · Docker · Linux
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Albert2006-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Albert2006-sys&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Albert2006-sys&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 <br/>
 
@@ -122,7 +122,7 @@ TensorFlow · PyTorch · Git · Docker · Linux
 
 <table align="center" width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### 🔷 Proddy AI
 Work management SaaS platform built with a modern full stack architecture, integrating AI-driven productivity features for teams.
@@ -130,7 +130,7 @@ Work management SaaS platform built with a modern full stack architecture, integ
 `Next.js` `Convex` `AI`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### 🔷 Stock Analysis Machine
 An AI-powered system for analyzing market data and surfacing actionable insights through intelligent data pipelines.
@@ -138,12 +138,22 @@ An AI-powered system for analyzing market data and surfacing actionable insights
 `Python` `ML` `Data`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🔷 CampusFlow
 Automated campus workflow system using n8n, integrating Twilio, Google Calendar, and Groq for deadline reminders and broadcasts.
 
 `n8n` `Automation` `APIs`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔷 IoT Platform
+An IoT platform for connecting, monitoring, and managing smart devices in real time, with a focus on reliable data pipelines and device-to-cloud communication.
+
+`IoT` `Cloud` `Real-time Data`
 
 </td>
 </tr>
