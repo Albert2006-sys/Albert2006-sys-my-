@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://github.com/Albert2006-sys-my">
+<a href="https://github.com/Albert2006-sys">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+Engineer;Full+Stack+Developer;AI+Enthusiast;Open+Source+Learner" alt="Typing SVG" />
 </a>
 
@@ -99,20 +99,20 @@ TensorFlow · PyTorch · Git · Docker · Linux
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Albert2006-sys-my&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Albert2006-sys-my&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Albert2006-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&count_private=true" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Albert2006-sys&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albert2006-sys-my&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albert2006-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Albert2006-sys-my&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Albert2006-sys&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff" width="90%"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Albert2006-sys-my&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+<img src="https://github-profile-trophy.vercel.app/?username=Albert2006-sys&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
 
 </div>
 
@@ -162,7 +162,7 @@ Automated campus workflow system using n8n, integrating Twilio, Google Calendar,
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Albert2006-sys-my&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Albert2006-sys&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
